@@ -1,0 +1,9 @@
+# окружения и сборка
+.venv*/
+__pycache__/
+build_temp/
+dist/
+release/
+# ключ подписи Android и личные настройки: не публиковать
+android/keys/
+*.jks
