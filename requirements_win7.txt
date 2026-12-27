@@ -1,0 +1,8 @@
+# Агент для Windows 7 (Python 3.8, 32 бита)
+pillow==9.5.0
+mss==9.0.1
+psutil==5.9.8
+pywin32==306
+pynput==1.7.6
+pystray==0.19.5
+pyinstaller==5.13.2
